@@ -4,9 +4,8 @@ dist/
 *.test
 *.out
 .DS_Store
-.env
-.env.*
 !.env.example
 /mcp-lockfile.json
 /ai-sec-capability-report.md
 /ai-sec-mcp
+node_modules

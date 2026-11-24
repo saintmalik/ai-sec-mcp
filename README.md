@@ -141,6 +141,8 @@ Fixtures:
 - `fixtures/bad-new-write-tool`: sneaky `write_file` with unconstrained path
 - `fixtures/bad-schema-drift`: same tool names, changed schema/description
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/saintmalik-ai-sec-mcp-vjp71k?v=d6424ab97597009401fc5baf5ccfec16)](https://m8ven.ai/mcp/saintmalik-ai-sec-mcp-vjp71k?s=readme)
+
 ## License
 
 Apache-2.0
